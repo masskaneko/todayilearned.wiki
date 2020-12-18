@@ -1,0 +1,13 @@
+
+# 2020/12
+
+## 2020/12/18
+* AZ-400 Microsoft Azure DevOps Solutions に合格してきた https://yomon.hatenablog.com/entry/2020/02/az400_cert
+* 【一夜漬けシリーズ】AZ-400：Microsoft Azure DevOps Solutions【約21時間】 https://docs.microsoft.com/ja-jp/users/tottokug/collections/yj16bewdg3e00o?WT.mc_id=learning-MSLearn-kryasuda&source=docs
+
+## 2020/12/16
+* Delegation Poker https://management30.com/practice/delegation-poker/
+* Team Decision Matrix https://management30.com/practice/team-decision-matrix/#download
+* 今まで口に出さない考えをチーム全員の前で引き出すことが大事だと思った
+* 決めなければならないがいつも決まらないことを題材にするのが良さそう。チーム全員に解決すべき問題だと思ってもらえそうだから。
+* スクラムで決まっているロールと意思決定を題材にして、スクラムでは決まっているが異論がある場合を明らかにできると面白い
