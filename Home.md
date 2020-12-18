@@ -1,11 +1,32 @@
 
 # 2020/12
 
-## 2020/12/18
+## 2020/12/19
+{Azure DevOps}{AZ-400}{Azure Rock Star}
+
 * AZ-400 Microsoft Azure DevOps Solutions に合格してきた https://yomon.hatenablog.com/entry/2020/02/az400_cert
 * 【一夜漬けシリーズ】AZ-400：Microsoft Azure DevOps Solutions【約21時間】 https://docs.microsoft.com/ja-jp/users/tottokug/collections/yj16bewdg3e00o?WT.mc_id=learning-MSLearn-kryasuda&source=docs
 
+## 2020/12/18
+{Git}{SSH}
+
+*  https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/error-permission-denied-publickey
+* .ssh/config
+
+```
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/github
+    IdentitiesOnly yes
+    IgnoreUnknown UseKeychain
+        UseKeychain yes
+        AddKeysToAgent yes
+```
+
 ## 2020/12/16
+{Management 3.0}
+
 * Delegation Poker https://management30.com/practice/delegation-poker/
 * Team Decision Matrix https://management30.com/practice/team-decision-matrix/#download
 * 今まで口に出さない考えをチーム全員の前で引き出すことが大事だと思った
