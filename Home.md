@@ -32,6 +32,8 @@ https://azurerockstar.connpass.com/event/195321/
 * コードを書ける環境がついている場合もある (例：最初の C# コードを記述する .NET エディター)
 
 ### Azureの機能を学ぶ前に抑えておくこと
+https://www2.slideshare.net/YuiAshikaga/azure-rock-star-community-day-2-jazug
+
 * JAZUG じゃずゆーじー
 * Tokyo Jazug Night - 月1 平日よる 毎回2テーマ
 * モジュールは 864 件あるぞ
@@ -86,7 +88,7 @@ https://cogbot.connpass.com
 * SQL is everywhere: デバイスやOSを選ばないというのが今まで。これからは、実行するインフラを選ばなくなる
 * SQL Platform Abstraction Layer を設けており、Linux 向けに書き直したわけではない
 * Linux 版も Learn で学べる。SQL Server 2019 on Linux Intro
-* LinkedIn Learning もある
+* LinkedIn Learning もある https://www.linkedin.com/learning/learning-azure-iot
 
 * AZ-400 Microsoft Azure DevOps Solutions に合格してきた https://yomon.hatenablog.com/entry/2020/02/az400_cert
 * 【一夜漬けシリーズ】AZ-400：Microsoft Azure DevOps Solutions【約21時間】 https://docs.microsoft.com/ja-jp/users/tottokug/collections/yj16bewdg3e00o?WT.mc_id=learning-MSLearn-kryasuda&source=docs
