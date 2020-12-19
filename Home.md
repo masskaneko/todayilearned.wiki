@@ -82,6 +82,11 @@ https://cogbot.connpass.com
 * 8時間で完了できることを意識して作った。1日で Cloud Skill Challenge 達成できる。
 
 ### SQL Server 2019 on Linux Intro
+* Linux でも K8s でも
+* SQL is everywhere: デバイスやOSを選ばないというのが今まで。これからは、実行するインフラを選ばなくなる
+* SQL Platform Abstraction Layer を設けており、Linux 向けに書き直したわけではない
+* Linux 版も Learn で学べる。SQL Server 2019 on Linux Intro
+* LinkedIn Learning もある
 
 * AZ-400 Microsoft Azure DevOps Solutions に合格してきた https://yomon.hatenablog.com/entry/2020/02/az400_cert
 * 【一夜漬けシリーズ】AZ-400：Microsoft Azure DevOps Solutions【約21時間】 https://docs.microsoft.com/ja-jp/users/tottokug/collections/yj16bewdg3e00o?WT.mc_id=learning-MSLearn-kryasuda&source=docs
