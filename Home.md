@@ -40,6 +40,10 @@ https://azurerockstar.connpass.com/event/195321/
 * このコレクションを学べば、セッション中の？が減ること間違いなし
 
 ### これからはじめるCI/CD(Azure Pipelines/GitHub Actions)
+* TFSUG から
+* Azure DevOps には割といっぱい機能がある - Boards, Repos, Pipelines, Tests, Artifacts, ほかサービスとの連携, Azure のセキュリティ
+* まともに作ると20時間は軽く超えるコレクションになる
+* 効果が高いのは Pipelines ではないかと考えコンテンツを作成
 
 ### Cogbot Community スタッフが選ぶ
 Microsoft Learn コレクション 2020 Winter
