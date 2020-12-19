@@ -76,11 +76,17 @@ https://cogbot.connpass.com
 
 コレクション作成が他の追随を許さない
 
-
 ### (まだギリギリ) 2020 年から始め (られ) る Cosmos DB 入門
+* Japan Azure Cosmos DB User Group
+* これだけ押さえておけば大丈夫という内容、Open API、アプリ開発、Functions との連携、SignalR など
+* 8時間で完了できることを意識して作った。1日で Cloud Skill Challenge 達成できる。
+
+### SQL Server 2019 on Linux Intro
 
 * AZ-400 Microsoft Azure DevOps Solutions に合格してきた https://yomon.hatenablog.com/entry/2020/02/az400_cert
 * 【一夜漬けシリーズ】AZ-400：Microsoft Azure DevOps Solutions【約21時間】 https://docs.microsoft.com/ja-jp/users/tottokug/collections/yj16bewdg3e00o?WT.mc_id=learning-MSLearn-kryasuda&source=docs
+* https://www.testpreptraining.com/blog/microsoft-azure-devops-solutions-az-400-cheat-sheet/
+* https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE3VP8d
 
 ## 2020/12/18
 {Git}{SSH}
