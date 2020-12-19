@@ -4,6 +4,17 @@
 ## 2020/12/19
 {Azure DevOps}{AZ-400}{Azure Rock Star}
 
+### opening
+
+### Microsoft Learn 最初の一歩
+
+### これからはじめるCI/CD(Azure Pipelines/GitHub Actions)
+
+### Cogbot Community スタッフが選ぶ
+Microsoft Learn コレクション 2020 Winter
+
+### (まだギリギリ) 2020 年から始め (られ) る Cosmos DB 入門
+
 * AZ-400 Microsoft Azure DevOps Solutions に合格してきた https://yomon.hatenablog.com/entry/2020/02/az400_cert
 * 【一夜漬けシリーズ】AZ-400：Microsoft Azure DevOps Solutions【約21時間】 https://docs.microsoft.com/ja-jp/users/tottokug/collections/yj16bewdg3e00o?WT.mc_id=learning-MSLearn-kryasuda&source=docs
 
