@@ -18,6 +18,18 @@ https://azurerockstar.connpass.com/event/195321/
     - Connpass ページからコレクションへ
 
 ### Microsoft Learn 最初の一歩
+* 速習 Azure Administrator 著者
+* 無料のオンライントレーニングプラットフォーム
+* 製品別 Azure, Power BI…
+* ロール別 - 開発者、管理者、ソリューションアーキテクト、学生…
+* CMU、オックスフォードなど大学が作ったコレクションもある
+* Microsoft Learn という名前ではあるが MS 製品にかかわらないデータサイエンスのコンテンツもある
+* Learn TV 動画
+* 資格 Microsoft Certifications - 資格をとるにはこれを勉強すればよいというコレクション。Learn に似たコンテンツ似た問題が出る。
+* 自分のレベルと興味に合わせたコレクションを作ることもできる
+* チームメンバー向けにコレクションを作る。例えば、Azure に詳しくないメンバー向けに、これを最初に学んでおくと理解が深まるとすすめる。
+* 最後に知識チェックができる
+* コードを書ける環境がついている場合もある (例：最初の C# コードを記述する .NET エディター)
 
 ### これからはじめるCI/CD(Azure Pipelines/GitHub Actions)
 
