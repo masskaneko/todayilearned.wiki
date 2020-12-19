@@ -2,9 +2,20 @@
 # 2020/12
 
 ## 2020/12/19
-{Azure DevOps}{AZ-400}{Azure Rock Star}
+{Azure DevOps}{AZ-400}{Azure Rock Star}  
+https://azurerockstar.connpass.com/event/195321/
 
 ### opening
+* Azure Rock Star とは
+* Microsoft Learn とは
+* Pluralsight azure.com/pluralsight無料
+* くらでべ
+* Cloud Skills Challenge
+    - 期間と開催ルールを決めて、個人/チームで獲得経験値やコレクション対応数を競うチャレンジ企画
+    - NTT Data, Qiita記事あり
+    - 2020/12/19 - 2021/1/19
+    - XP Growth Challenges, Collection Challenges
+    - Connpass ページからコレクションへ
 
 ### Microsoft Learn 最初の一歩
 
