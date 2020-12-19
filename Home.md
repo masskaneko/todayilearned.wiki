@@ -45,8 +45,37 @@ https://azurerockstar.connpass.com/event/195321/
 * まともに作ると20時間は軽く超えるコレクションになる
 * 効果が高いのは Pipelines ではないかと考えコンテンツを作成
 
-### Cogbot Community スタッフが選ぶ
-Microsoft Learn コレクション 2020 Winter
+### Cogbot Community スタッフが選ぶ Microsoft Learn コレクション 2020 Winter
+* Cogbot - Cognitive Services x Bot Framework, Bot Service, Virtual Agent
+* 4名で作ったのに6本もある
+* 大森さんコレクション3つ - やりたいことから逆引き
+* 請求書を自動で読み取って構造化データとして活用する
+    - 画像,PDFの請求書を Blog Storage に
+    - Blog Trigger で Logic App 起動
+    - Cognitive Services From Recognizer でフォームデータ解析 (最近日本語対応)
+    - 解析したデータを Cosmos DB に保存
+* 問い合わせメールをDBに保存、緊急性の高いものは優先対応
+    - 問い合わせメール、フォームを M365 Event Trigger で Logic App 起動
+    - まずは One Drive にデータ保存
+    - ネガポジ分析を Cognitive Services Text Analytics
+    - キーワード抽出、文意クラス分け Cognitive Services Language Understanding
+    - ネガティブまたはキーワードがあれば Outlook メール転送
+* 写真を整理&タグ付けして検索可能にする
+    - Blog Storage に画像を保存すると Timer Trigger で Function 起動
+    - メタデータを Cosmos DB に保存
+    - サーチのインデックスを作成
+    - 写っているものを Cognitive Services Computer Vision, Face, Custom Vision で判定してタグ付与
+    - Web API で Search
+* ラムダアーキテクチャーを利用したデータのインジェストと Automated Machine Learning
+* Slack にアップロードされた人の顔の感情にマッチした絵文字を置き換えるボットを作る
+    - Slack から webhook で Function 呼び出し
+    - Cognitive Service Face API で画像
+    - Azure Functions Core Tools
+
+https://cogbot.connpass.com
+
+コレクション作成が他の追随を許さない
+
 
 ### (まだギリギリ) 2020 年から始め (られ) る Cosmos DB 入門
 
