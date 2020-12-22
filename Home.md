@@ -1,9 +1,15 @@
 
 # 2020/12
 
-## 2020/12/20
-{DIY}
+## 2020/12/22 {Python}{AZ-400}
+* try catch KeyERROR
 
+## 2020/12/21 {Python}
+* pathlib, glob, pprint
+    - https://note.nkmk.me/python-pathlib-iterdir-glob/
+* re.sub, replace
+
+## 2020/12/20 {DIY}
 * 爪付きナット, ハンガーボルト
     - 向きが決まっているものを取り付けるには向いていない。回して締めるものなので、締まったときの向きを決めづらい。
 * ダブルナット
@@ -13,8 +19,7 @@
 * ドリル
     - ハンドドリル向けのものは六角。丸いドリルもあるので注意。
 
-## 2020/12/19
-{Azure DevOps}{AZ-400}{Azure Rock Star}  
+## 2020/12/19 {Azure DevOps}{AZ-400}{Azure Rock Star}  
 https://azurerockstar.connpass.com/event/195321/
 
 ### opening
@@ -107,8 +112,7 @@ https://cogbot.connpass.com
 * https://www.testpreptraining.com/blog/microsoft-azure-devops-solutions-az-400-cheat-sheet/
 * https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE3VP8d
 
-## 2020/12/18
-{Git}{SSH}
+## 2020/12/18 {Git}{SSH}
 
 *  https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/error-permission-denied-publickey
 * .ssh/config
@@ -124,9 +128,7 @@ Host github.com
         AddKeysToAgent yes
 ```
 
-## 2020/12/16
-{Management 3.0}
-
+## 2020/12/16 {Management 3.0}
 * Delegation Poker https://management30.com/practice/delegation-poker/
 * Team Decision Matrix https://management30.com/practice/team-decision-matrix/#download
 * 今まで口に出さない考えをチーム全員の前で引き出すことが大事だと思った
