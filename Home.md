@@ -1,13 +1,17 @@
 
 # 2020/12
 
-## 2020/12/22 {Python}{AZ-400}
-* try catch KeyERROR
+## 2020/12/22 {AZ-400}
+* AZ-400 の試験範囲を確認。無勉だとインフラ、セキュリティが全滅しそう。
+    - https://docs.microsoft.com/en-us/learn/browse/?terms=AZ-400
+* とりあえずロギングから https://docs.microsoft.com/en-us/learn/modules/capture-application-logs-app-service/
+* MS Learn のページで Azure Cloud Shell が動いて、MS Learn 用のサブスクリプションとリソースグループがあって GitHub からとってきたものを App Service で動かせるのがすごい。1日に作れるサンドボックスの最大数が10で、1つあたり4時間で消えるのもよくできてる。
 
 ## 2020/12/21 {Python}
 * pathlib, glob, pprint
     - https://note.nkmk.me/python-pathlib-iterdir-glob/
 * re.sub, replace
+* try catch KeyERROR
 
 ## 2020/12/20 {DIY}
 * 爪付きナット, ハンガーボルト
