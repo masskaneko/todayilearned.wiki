@@ -10,6 +10,7 @@
 ## 2020/12/21 {Python}
 * pathlib, glob, pprint
     - https://note.nkmk.me/python-pathlib-iterdir-glob/
+* codec.open
 * re.sub, replace
 * try catch KeyERROR
 
