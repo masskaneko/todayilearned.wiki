@@ -2,6 +2,10 @@
 # 2020/12
 
 ## 2020/12/24
+* https://docs.microsoft.com/en-us/learn/modules/control-and-organize-with-azure-resource-manager/
+* リソースグループ、タグ、リソースポリシー、リソースコントロール、リソースロック
+* リソースグループはネストできない
+* タグを適用できないリソースタイプがある
 
 ## 2020/12/23
 * textlint を試した。標準ルールと自分ルールがある。CLI 実行。vscode の拡張もある。保存トリガーで実行できるほど早く終わるかはギリギリの印象。5秒超えるとだめそう。
