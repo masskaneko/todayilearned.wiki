@@ -1,11 +1,14 @@
 
 # 2020/12
 
-## 2020/12/24
+## 2020/12/24 {AZ-400}
 * https://docs.microsoft.com/en-us/learn/modules/control-and-organize-with-azure-resource-manager/
-* リソースグループ、タグ、リソースポリシー、リソースコントロール、リソースロック
-* リソースグループはネストできない
-* タグを適用できないリソースタイプがある
+    - リソースグループ、タグ、リソースポリシー、リソースコントロール、リソースロック
+    - リソースグループはネストできない
+    - タグを適用できないリソースタイプがある
+* https://www.bpmn.org/
+    - Business Process Model and Notation らしい。ISTQB FL MBT で扱われている。
+    - MBT 初の和書が出るらしい https://techbookfest.org/product/5738353217503232
 
 ## 2020/12/23
 * textlint を試した。標準ルールと自分ルールがある。CLI 実行。vscode の拡張もある。保存トリガーで実行できるほど早く終わるかはギリギリの印象。5秒超えるとだめそう。
