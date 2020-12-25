@@ -1,7 +1,7 @@
 
 # 2020/12
 
-## 2020/12/24 {AZ-400}
+## 2020/12/24 {AZ-400} {Testing}
 * https://docs.microsoft.com/en-us/learn/modules/control-and-organize-with-azure-resource-manager/
     - リソースグループ、タグ、リソースポリシー、リソースコントロール、リソースロック
     - リソースグループはネストできない
