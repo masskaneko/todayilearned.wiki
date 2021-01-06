@@ -1,5 +1,10 @@
 # 2021/01
 
+## 2021/01/06 {env} {textlint}
+* msys2 から vscode を起動したときに出るログを無効化する方法が全然わからなくて質問した https://stackoverflow.com/questions/65597519/how-to-disable-stdout-or-stderr-by-vscode-executing-from-msys2-bash
+* textlint で lint/ が md と同じディレクトリにあったときは textlint some.md でいけたけど、lint/ が別に移ってから No rules found になってしまった。`--rulesdir` で lint/ を指定すると思ったんだけど違うっぽい。公式見てもわからなかった。
+* UTP2 と SysML を覚えた方がいいか？って感じ (学んでない)
+
 ## 2021/01/05 {InnerSource} {SEPA}
 * InnerSource による多事業全体最適のインセンティブを考えたら、それらの事業を同じ会社で行う意義に辿り着いた。それがないと別々で良いという結論になる。12/12 にも同じことを考えていた。 https://twitter.com/masskaneko/status/1337631612364673026
 * SEPA本の翻訳初手として前に訳した Re:View 形式の文を Markdown にした。章の構成がところどころ変わっていた。一見同じに見えても部分的に違うところも散見できた。
