@@ -1,5 +1,8 @@
 # 2021/01
 
+## 2021/01/12 {Python}
+* pathlib の path は str ではないので、str で path を期待しているところには str() でキャストが必要。pathlib の型で str を受ける関数に渡しても警告が出ない。
+
 ## 2021/01/06 {env} {textlint}
 * msys2 から vscode を起動したときに出るログを無効化する方法が全然わからなくて質問した https://stackoverflow.com/questions/65597519/how-to-disable-stdout-or-stderr-by-vscode-executing-from-msys2-bash
 * textlint で lint/ が md と同じディレクトリにあったときは textlint some.md でいけたけど、lint/ が別に移ってから No rules found になってしまった。`--rulesdir` で lint/ を指定すると思ったんだけど違うっぽい。公式見てもわからなかった。
