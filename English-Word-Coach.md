@@ -1,6 +1,8 @@
 # 2021/02
 * [encompass](https://www.ldoceonline.com/dictionary/encompass)
 * [audit](https://www.ldoceonline.com/dictionary/audit)
+* [retrieval](https://www.ldoceonline.com/dictionary/retrieval)
+* [amenable](https://www.ldoceonline.com/dictionary/amenable)
 
 # 2021/01
 
