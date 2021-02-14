@@ -1,4 +1,5 @@
 # 2021/02
+* [preclude](https://www.ldoceonline.com/dictionary/preclude)
 * [ponder](https://www.ldoceonline.com/dictionary/ponder)
 * [malicious](https://www.ldoceonline.com/dictionary/malicious)
 * [invariably](https://www.ldoceonline.com/dictionary/invariably)
