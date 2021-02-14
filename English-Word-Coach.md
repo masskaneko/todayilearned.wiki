@@ -1,4 +1,5 @@
 # 2021/02
+* [aesthetics](https://www.ldoceonline.com/dictionary/aesthetics)
 * [encompass](https://www.ldoceonline.com/dictionary/encompass)
 * [audit](https://www.ldoceonline.com/dictionary/audit)
 * [retrieval](https://www.ldoceonline.com/dictionary/retrieval)
