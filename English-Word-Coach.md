@@ -1,4 +1,5 @@
 # 2021/02
+* [invariably](https://www.ldoceonline.com/dictionary/invariably)
 * [aesthetics](https://www.ldoceonline.com/dictionary/aesthetics)
 * [encompass](https://www.ldoceonline.com/dictionary/encompass)
 * [audit](https://www.ldoceonline.com/dictionary/audit)
