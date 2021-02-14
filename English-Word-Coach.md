@@ -1,4 +1,5 @@
 # 2021/02
+* [ponder](https://www.ldoceonline.com/dictionary/ponder)
 * [malicious](https://www.ldoceonline.com/dictionary/malicious)
 * [invariably](https://www.ldoceonline.com/dictionary/invariably)
 * [aesthetics](https://www.ldoceonline.com/dictionary/aesthetics)
