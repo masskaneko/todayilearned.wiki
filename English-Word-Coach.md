@@ -1,4 +1,6 @@
 # 2021/02
+* [refurbish](https://www.ldoceonline.com/dictionary/refurbish)
+* [replenish](https://www.ldoceonline.com/dictionary/replenish)
 * [preclude](https://www.ldoceonline.com/dictionary/preclude)
 * [ponder](https://www.ldoceonline.com/dictionary/ponder)
 * [malicious](https://www.ldoceonline.com/dictionary/malicious)
