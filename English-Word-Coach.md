@@ -1,4 +1,5 @@
 # 2021/02
+* [nutrient](https://www.ldoceonline.com/dictionary/nutrient)
 * [refurbish](https://www.ldoceonline.com/dictionary/refurbish)
 * [replenish](https://www.ldoceonline.com/dictionary/replenish)
 * [preclude](https://www.ldoceonline.com/dictionary/preclude)
