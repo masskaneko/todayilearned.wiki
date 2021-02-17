@@ -3,7 +3,7 @@
 * [hype](https://www.ldoceonline.com/dictionary/hype)
 * [incorporate](https://www.ldoceonline.com/dictionary/incorporate)
 * [pundit](https://www.ldoceonline.com/dictionary/pundit)
-* [stress](https://www.ldoceonline.com/dictionary/stress)
+* [stress](https://www.ldoceonline.com/dictionary/stress) (verb)
 * [cognoscenti](https://www.ldoceonline.com/dictionary/cognoscenti)
 * [consequence](https://www.ldoceonline.com/dictionary/consequence)
 * [tacit](https://www.ldoceonline.com/dictionary/tacit)
