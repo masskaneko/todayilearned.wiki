@@ -1,4 +1,5 @@
 # 2021/02
+* [foster](https://www.ldoceonline.com/dictionary/foster)
 * [nutrient](https://www.ldoceonline.com/dictionary/nutrient)
 * [refurbish](https://www.ldoceonline.com/dictionary/refurbish)
 * [replenish](https://www.ldoceonline.com/dictionary/replenish)
