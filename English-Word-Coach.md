@@ -1,4 +1,5 @@
 # 2021/02
+* [tacit](https://www.ldoceonline.com/dictionary/tacit)
 * [foster](https://www.ldoceonline.com/dictionary/foster)
 * [nutrient](https://www.ldoceonline.com/dictionary/nutrient)
 * [refurbish](https://www.ldoceonline.com/dictionary/refurbish)
