@@ -1,4 +1,11 @@
 # 2021/02
+* [doom](https://www.ldoceonline.com/dictionary/doom)
+* [hype](https://www.ldoceonline.com/dictionary/hype)
+* [incorporate](https://www.ldoceonline.com/dictionary/incorporate)
+* [pundit](https://www.ldoceonline.com/dictionary/pundit)
+* [stress](https://www.ldoceonline.com/dictionary/stress)
+* [cognoscenti](https://www.ldoceonline.com/dictionary/cognoscenti)
+* [consequence](https://www.ldoceonline.com/dictionary/consequence)
 * [tacit](https://www.ldoceonline.com/dictionary/tacit)
 * [foster](https://www.ldoceonline.com/dictionary/foster)
 * [nutrient](https://www.ldoceonline.com/dictionary/nutrient)
