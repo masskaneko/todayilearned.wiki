@@ -2,7 +2,7 @@
 
 # 2021/04
 * [profound](https://www.ldoceonline.com/dictionary/profound)
-* [prosmise](https://www.ldoceonline.com/dictionary/promise)
+* [prosmising](https://www.ldoceonline.com/dictionary/promising)
 * [niche](https://www.ldoceonline.com/dictionary/niche)
 * [dedicate](https://www.ldoceonline.com/dictionary/dedicate)
 * [adherent](https://www.ldoceonline.com/dictionary/adherent)
