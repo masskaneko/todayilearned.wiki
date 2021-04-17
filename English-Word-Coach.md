@@ -1,5 +1,11 @@
+<!-- * [](https://www.ldoceonline.com/dictionary/) -->
+
 # 2021/04
 * [profound](https://www.ldoceonline.com/dictionary/profound)
+* [prosmise](https://www.ldoceonline.com/dictionary/promise)
+* [niche](https://www.ldoceonline.com/dictionary/niche)
+* [dedicate](https://www.ldoceonline.com/dictionary/dedicate)
+* [adherent](https://www.ldoceonline.com/dictionary/adherent)
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
