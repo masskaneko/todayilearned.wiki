@@ -11,6 +11,12 @@
 * [mindboggling](https://www.ldoceonline.com/dictionary/mindboggling)
 * [contemplate](https://www.ldoceonline.com/dictionary/contemplate)
 * [clamour](https://www.ldoceonline.com/dictionary/clamour)
+* [formidable](https://www.ldoceonline.com/dictionary/formidable)
+* [perception](https://www.ldoceonline.com/dictionary/perception)
+* [rally](https://www.ldoceonline.com/dictionary/rally)
+* [sheer](https://www.ldoceonline.com/dictionary/sheer)
+* [extrapolate](https://www.ldoceonline.com/dictionary/extrapolate)
+* [modest](https://www.ldoceonline.com/dictionary/modest)
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
