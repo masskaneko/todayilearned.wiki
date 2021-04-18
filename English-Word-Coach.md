@@ -10,6 +10,7 @@
 * [level off](https://www.ldoceonline.com/dictionary/level-off-out)
 * [mindboggling](https://www.ldoceonline.com/dictionary/mindboggling)
 * [contemplate](https://www.ldoceonline.com/dictionary/contemplate)
+* [clamour](https://www.ldoceonline.com/dictionary/clamour)
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
