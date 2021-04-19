@@ -17,16 +17,21 @@
 * [sheer](https://www.ldoceonline.com/dictionary/sheer)
 * [extrapolate](https://www.ldoceonline.com/dictionary/extrapolate)
 * [modest](https://www.ldoceonline.com/dictionary/modest)
+* [substantial](https://www.ldoceonline.com/dictionary/substantial)
+* [distinct](https://www.ldoceonline.com/dictionary/distinct)
+* [overarch](https://www.ldoceonline.com/dictionary/overarch)
+* [disparate](https://www.ldoceonline.com/dictionary/disparate)
+* [foster](https://www.ldoceonline.com/dictionary/foster)
+* [mold](https://www.ldoceonline.com/dictionary/mold)
+* [burden](https://www.ldoceonline.com/dictionary/burden)
+* [prejudice](https://www.ldoceonline.com/dictionary/prejudice)
+* [emerging market](https://en.wikipedia.org/wiki/Emerging_market)
+* [flock](https://www.ldoceonline.com/dictionary/flock)
+* [imprint](https://www.ldoceonline.com/dictionary/imprint)
+* [fad](https://www.ldoceonline.com/dictionary/fad)
+* [endure](https://www.ldoceonline.com/dictionary/endure)
+* be best left to
 
-substantial
-distinct
-having as much to do with
-overarch
-disparate
-foster
-mold
-burden
-prejudice
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
