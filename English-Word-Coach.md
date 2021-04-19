@@ -24,6 +24,9 @@ having as much to do with
 overarch
 disparate
 foster
+mold
+burden
+prejudice
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
