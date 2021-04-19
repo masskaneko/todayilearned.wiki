@@ -18,6 +18,11 @@
 * [extrapolate](https://www.ldoceonline.com/dictionary/extrapolate)
 * [modest](https://www.ldoceonline.com/dictionary/modest)
 
+substantial
+distinct
+having as much to do with
+
+
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
 * [hype](https://www.ldoceonline.com/dictionary/hype)
