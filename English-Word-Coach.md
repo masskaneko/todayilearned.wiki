@@ -23,7 +23,7 @@ distinct
 having as much to do with
 overarch
 disparate
-
+foster
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
