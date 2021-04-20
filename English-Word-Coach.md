@@ -32,7 +32,9 @@
 * [underlie](https://www.ldoceonline.com/dictionary/underlie)
 * [endure](https://www.ldoceonline.com/dictionary/endure)
 * be best left to
+* [successor](https://www.ldoceonline.com/dictionary/successor)
 
+unrelenting
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
