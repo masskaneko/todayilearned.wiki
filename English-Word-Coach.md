@@ -35,6 +35,15 @@
 * [successor](https://www.ldoceonline.com/dictionary/successor)
 
 unrelenting
+pervasive
+worthwhile paper
+notion of ambient intelligence
+intuitive user interface
+The sprinkler heads are unobtrusive, almost invisible against the ceiling.
+we are well on our way to intelligent systems
+apps that provide ever-increasing functionality
+needs to accomodate difference usage scenarios
+
 
 # 2021/02
 * [doom](https://www.ldoceonline.com/dictionary/doom)
