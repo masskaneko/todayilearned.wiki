@@ -43,6 +43,13 @@ The sprinkler heads are unobtrusive, almost invisible against the ceiling.
 we are well on our way to intelligent systems
 apps that provide ever-increasing functionality
 needs to accomodate difference usage scenarios
+foresee what will happen in the future
+it's nothing new
+rudimentary knowledge, methods, equipments, systems
+where his family resided
+process models must be designed to embrace change
+the basic tenets of the agile philosophy
+methods must be used judiciously
 
 
 # 2021/02
