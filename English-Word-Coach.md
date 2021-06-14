@@ -1,5 +1,11 @@
 <!-- * [](https://www.ldoceonline.com/dictionary/) -->
 
+# 2021/06
+## 06/14
+* critic is a person.
+* critique is a report or a person's work or ideas.
+* criticism is act.
+
 # 2021/04
 * [profound](https://www.ldoceonline.com/dictionary/profound)
 * [prosmising](https://www.ldoceonline.com/dictionary/promising)
