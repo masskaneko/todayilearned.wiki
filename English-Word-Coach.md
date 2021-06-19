@@ -1,6 +1,10 @@
 <!-- * [](https://www.ldoceonline.com/dictionary/) -->
 
 # 2021/06
+## 06/18
+* [lead sb up the garden path](https://dictionary.cambridge.org/dictionary/english/lead-sb-up-the-garden-path)
+* [garden path sentence](https://en.wikipedia.org/wiki/Garden-path_sentence)
+
 ## 06/14
 * critic is a person.
 * critique is a report or a person's work or ideas.
