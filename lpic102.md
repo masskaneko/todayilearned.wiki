@@ -1,0 +1,165 @@
+# 単元
+
+## Q
+
+.  
+.  
+.  
+.  
+
+## A
+
+# 
+
+* 白本 102 4章 システムサービスの管理
+    - 時刻
+        - システムクロック(Linux カーネル)、ハードウェアクロック(マザーボード)
+            - 例えば date コマンドは、システムクロックに基づき、/etc/localtime を参照してローカルタイムに変換する
+            - ハードウェアクロックのインターバルタイマー割り込みによってシステムクロックが進む
+			- `hwclock -r` ハードウェアクロックを表示
+            - 一方をもう一方に合わせることができる `hwclock -systohc` (system to hardware clock), `hwclock -hctosys` (hardware clock to system)
+				- to hardWare `-w`, to Sys `-s`
+        - NTP
+            - NTPクライアントがNTPサーバーから得た時刻をシステムクロックに設定できる
+            - NTPサーバーには stratum0, 1, 2... という階層がある。stratum 0 はリファレンスクロックと呼ばれ、原子時計やGPSといった厳密な時刻源である。これに基づいたNTPサーバーが stratum 1 である。最下位はstratum 16である。
+            - /etc/ntp.conf NTPデーモンが参照するファイル
+                - driftfile: NTPサーバーの参照時刻からのずれを記録するファイルを指定。/var/lib/ntp/drift
+                - restrict: アクセスコントロールリストの指定
+                - server: 外部NTPサーバーの指定。IPアドレスまたはDNS名(例: 0.rhel.pool.ntp.org)。ローカルのシステムクロックを指定する場合は server 127.127.1.0 と書く。
+                    - デフォルトは64秒でポーリングする。指定したサーバーの後に iburst オプションをつけると2秒間隔になる。
+			- ntpq: NTPサーバーとの同期状態を表示
+				- -p 一覧表示
+				- -t 対話モード
+				- `*` 時刻同期中のNTPサーバー、`+` 時刻同期可能なNTPサーバー、`-` 参照しないNTPサーバー
+				- 表示例と解説 http://www.usupi.org/sysad/215.html
+			- ntpdate: NTPサーバーから現在時刻を取得してシステムクロックに反映させる
+				- `ntpdate pool.ntp.org`
+        - Chrony
+            - NTPサーバー。ntpd の後継。chronyd がデーモン。chronyc が管理コマンド。
+            - /etc/chrony/chrony.conf(Debian), /etc/chrony.conf(RedHat)
+                - server ホスト名 (ntp.conf と同じく iburst が使える)
+                - driftfile /var/lib/chrony/drift
+				- rtcsync (システムクロックをハードウェアクロックに同期する。デフォルトでは11分ごとに。)
+            - chronyd を有効化 `systemctl enable chronyd.service`
+            - chronyc
+                - 何もつけなければ対話モード(chronyc>)。オプションをつけることもできる。
+                - `chronyc sources` 時刻源の情報を表示
+				- `chronyc sourcestats` 時刻源の統計情報を表示
+				- `chronyc tracking` 時刻同期の詳細情報を表示
+        - timedatectl
+            - systemd を利用して、日時、時刻、タイムゾーンを管理
+            - `timedatectl list-timezones | grep Tokyo` Asia/Tokyo というタイムゾーンがあることがわかる `timedatectl set-timezone Asia/Tokyo`
+            - `timedatectl set-time 'yyyy-mm-dd hh:mm:ss'` で手動設定できる
+				- chronyd が動いていると設定できない `Failed to set time: NTP unit is active`
+				- システムクロックとハードウェアクロックの両方が設定される
+				- date の場合、書式が MMDDhhmmYYYY.ss である。
+			- `timedate ctl set-ntp yes` NTPによる時刻同期有効無効設定
+    - 時刻に基づいた実行
+        - systemd の timer ユニット
+            - 定期実行, 従来は cron
+                - /etc/systemd/system/*.timer
+                - .timer が .service を起動する
+                - .service
+                    - `RefuseManualStart=no` 間接起動のみ (systemd start *.service できない) `RefuseManualStop=yes` 手動停止は可能
+                    - `ExecStart=実行したいコマンドのフルパス`
+                - .timer
+                    - `OnBootSec=1min` 起動後に実行する時間, `OnUnitActiveSec=3min` 実行間隔, `Unit=foo.service` 定期実行させたい処理
+                    - .timer を書いたら有効化して `systemctl enable foo.timer` すぐ実行させたければ `systemctl start foo.timer`
+                    - 作ったtimerが動いているか確認 `systemctl status foo.timer` timer群の中にあるか確認 `systemctl list-timers` 実行結果のログを確認 `journalctl -u foo`
+            - 指定時間後に1回だけ実行 `systemd-run --unit=foo --on-active=60m 実行したいコマンド`
+        - cron
+            - 設定変更 `crontab -e` デフォルトでviが起動する。環境変数VISUALまたはEDITORで変えられる。
+            - 設定すると `/var/spool/cron/ユーザ名` が設定ファイルとして保存される
+            - システムのcrontab設定は `/etc/crontab`
+            - ユーザーがcronを使えるか `/etc/cron.allow`(ホワイトリスト), `/etc/cron.deny`(ブラックリスト) で設定できる。
+            - 今の設定確認 `crontab -l`
+    - システムログ
+        - 古い方より4方式 syslog, rsyslog, syslog-ng, systemd journal (syslog-ng だけ後方互換性がない)
+		- https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/system_administrators_guide/ch-viewing_and_managing_log_files
+        - systemd journal
+            - カーネルのログ /dev/kmsg, サービスのログ stdout/stderr, アプリケーションのsyslog()経由によるログ /dev/log を扱う
+            - 揮発ログ /run/log/journal/マシンID/*.journal (バイナリファイル)
+            - 不揮発ログ /var/log/journal/マシンID/*.journal (バイナリファイル)
+            - systemd-journal を採用している多くのディストリビューションでは rsyslog と組み合わせている
+                - /run/systemd/journal/syslog (ソケットファイル)を rsyslogd が読み、/dev/console, /var/log/messeges, /var/log/secure を出力
+            - /etc/systemd/journald.conf
+                - デフォルトでは再起動するたびにログが消える Storage=persistent によって永続化（いらんと思うけど）
+            - `systemd-cat コマンド` コマンドの実行ログが journald で扱う
+            - journalctl コマンド
+				- 全て表示 -a, --all
+                - 時間範囲内のログ --since="" --until=""
+                - 指定プライオリティ以上 -p, --priority
+                - リアルタイムに表示 -f, --follow
+                - 最新のものを表示(古い順に表示して最後に飛ぶ) -e, --pager-end
+                - 新しい順に表示 -r, --reverse
+				- 特定プロセスのログを表示 _PID=
+				- 特定ユーザーのログを表示 _UID=
+        - syslog, rsyslog
+            - /etc/syslog.conf
+            - 指定したプライオリティ以上のログを記録する `ファシリティ.プライオリティ ログ出力パス` (例: mail.info /var/log/maillog)
+            - 指定したプライオリティのみのログを記録する場合は `ファシリティ.=プライオリティ ログ出力パス` (例: kern.=crit /var/log/messages) こんなことしないけど
+            - ファシリティ: kern カーネル(0), user(1), mail(2) ... ftp(11) まで予約されていて、local0 (16) ～ local7 (23)がローカル用。
+            - プライオリティ: 最高から emerg, alert, crit, err, warning, notice, info, debug, none(記録しない).
+                - よく見る /var/log/messages には、だいたいのファシリティのinfo以上のメッセージが記録される。（例外: mail, news, authpriv)
+			- ログ出力パスの代わりに外部の syslog サーバーを指定可能 `@サーバーホスト名`
+            - logger
+                - 任意のファシリティとプライオリティのログをsyslogに送る。例: `logger -p user.info "Syslog Test"` を実行すると /var/log/messages に記録される
+			- https://www.infraeye.com/study/linuxz45.html
+* 白本 102 5章 ネットワークの基礎
+    - IPv4
+        - ホスト部で使えるビット数から使えるアドレス数を計算、ネットワークアドレス、ブロードキャストアドレス、ルーターの3つを引いたものがホストとして使えるアドレス数
+            - /26 の場合、2^6 - 3=61
+        - あるIPアドレスがローカルネットワークに存在するかの判断は、そのアドレスにネットマスクを被せた結果がローカルホストのネットワークアドレスに一致するかで判断
+    - IPv6
+        - 128ビット、フルで書くと:が7つ 0000:ffff:0000:ffff:0000:ffff:0000:ffff, 0 が連続するフィールドを1箇所だけ :: と省略できる, ブロードキャストがなくマルチキャストを使う
+        - Global Unicast Address: 全IPv6ネットワーク, 2001::, 2002::, 2003::
+        - Unique Local Address: 組織内ネットワーク, fc00::
+        - Link Local Address: 組織内ネットワークの1セグメント, fe00::
+    - /etc/services
+        - サービスとポートの対応。ftp(20), ssh(22), smtp(25), domain(53), http(80), https(443) など。domain は DNS を表すことに注意(dns と書かれない)。
+    - 0-1024 特権が必要なポート。一般ユーザーはバインドできない。
+    - xinetd
+        - ネットワークからのサービスリクエストを受け付け、リクエストに対応したサーバプロセスを起動するデーモン
+    - netstat
+        - TCP, UDP のサービスポート状態(-t, -u), UNIXドメインソケットの状態(-x), ルーティング情報(-r)。TCP,UDP,UNIX全部入り(-a, --all)。`netstat --ar`
+        - IPアドレスはドメイン名で、ポート番号はサービス名で表示される。-n (numeric) をつけると数字で表示される。
+        - -nr において Destination が 0.0.0.0 のエントリがデフォルトルート 
+        - 何のプロセスがポートを開いているか -p で確認可能
+        - 何をLISTENしているかで何のサーバーか推測可能（例：smtp を LISTEN している→メール送信サーバー）
+    - ping6
+        - IPv6 アドレスに対する ping コマンド。リンクローカルアドレスを指定する場合は `ping6 -I eth0 fe80::........` のようにネットワークインターフェースを指定する
+    - traceroute, traceroute6
+        - デフォルトは UDP。-I で ICMP。
+    - ip
+        - ネットワークインターフェースの表示と設定、ルーティングテーブルの表示やエントリの追加と削除。ifconfig, route, netstat の後継にあたる。
+        - link
+            - eth0 を有効化 `ip link set eth0 up`
+                - ifconfig なら `ifconfig eth0 172.16.0.1 up`
+            - eth0 の通信量を表示 `ip -s link show eth0`
+        - addr
+            - eth0 のネットワークアドレス設定 `ip addr add 172.16.0.2/16 dev eth0`
+        - route
+            - ルーティングテーブルの表示 `ip route`
+            - ルーティングテーブルにエントリを追加 `ip route add 172.16.0.2/16 via 172.16.255.254`
+    - nmcli
+        - device
+            - 何のネットワークインターフェース（eth0 など）があるか `nmcli device`
+        - general
+            - このマシンのホスト名を表示 `nmcli general hostname`
+            - このマシンのホスト名を設定 `nmcli general hostname NEW_HOST_NAME`
+        - connection
+            - 接続名、接続UUID、接続タイプ、デバイスを表示（例：有線LANポート、WiFi の情報を表示）`nmcli connection`
+        - networking
+            - インターネットにどこまで接続できているか `nmcli networking connectivity` {none, portal, limited, full} Windows のタスクバーでたまに出る制限付きみたいなものだと思う
+* セキュリティ
+	- ssh
+		- 公開鍵認証
+			- ホスト認証（クライアントがサーバーの公開鍵を未入手）：ユーザーがサーバーの公開鍵（のフィンガープリント）に対してyesと入力すればknown_hostsにサーバーの公開鍵が保存される。
+			- ホスト認証（クライアントがサーバーの公開鍵を入手)：サーバーがクライアントにサーバーの公開鍵を送る。クライアントはknown_hostsにある公開鍵と比べる。比較結果が一致した場合（または初回の接続でサーバーの公開鍵を入手した場合）、クライアントはサーバーの公開鍵を用いて暗号化したデータを作成し、サーバーに送信する。サーバーはそのデータをサーバーの秘密鍵（サーバーにしかない）で複合し、複合データをクライアントに返す。クライアントは、返されたデータと送ったデータが一致すれば正しいサーバーホストと判断する。
+			- ユーザー認証：ユーザーは自身の公開鍵をサーバーに事前に登録しておく。ユーザーは自身の秘密鍵で電子署名を生成する。サーバーはその電子署名をユーザーの公開鍵で検証する。
+	- gpg
+		- -e, --encrypt
+		- -k, --list-keys, --list-public-keys
+		- -r, --recipient
+		- --sign
+		- --verify
