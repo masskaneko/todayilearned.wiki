@@ -19,6 +19,8 @@
 * `newaliases` `/etc/aliases` を編集した後に反映させるコマンド
 * `/var/log/journal/` systemd-journald のログを永続的に保存させる場所
 * `journalctl --vacuum-time` 指定した期間より古いアーカイブジャーナルを削除する
+* `timedatectl set-time "2019-05-01 15:30:27"` set-time を抜かないように
+* `hwclock --systohc` -ではなく--である。--hctosysも同じ。
 
 
 # シェル
